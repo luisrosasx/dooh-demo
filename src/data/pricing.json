@@ -1,0 +1,20 @@
+{
+  "fees": {
+    "platform": 0.10,
+    "tax": 0.16
+  },
+  "minimums": {
+    "days": 7,
+    "budget": 5000
+  },
+  "discounts": {
+    "14days": 0.05,
+    "30days": 0.10,
+    "multiScreen": {
+      "3": 0.05,
+      "5": 0.10,
+      "10": 0.15
+    }
+  }
+}
+

@@ -1,0 +1,364 @@
+{
+  "screens": [
+    {
+      "id": "scr-001",
+      "name": "Plaza Satélite - Entrada Principal",
+      "venue": {
+        "type": "plaza",
+        "name": "Plaza Satélite"
+      },
+      "location": {
+        "address": "Circuito Centro Comercial 2251",
+        "city": "CDMX",
+        "lat": 19.5069,
+        "lng": -99.2344
+      },
+      "specs": {
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "resolution": "1920x1080"
+      },
+      "photo": "https://images.unsplash.com/photo-1567449303078-57ad995bd329?w=800&h=600&fit=crop",
+      "pricing": {
+        "basePerDay": 2500,
+        "cpm": 45
+      },
+      "traffic": {
+        "daily": 45000,
+        "peakHours": ["12:00", "14:00", "18:00", "20:00"]
+      },
+      "availability": "available"
+    },
+    {
+      "id": "scr-002",
+      "name": "Smart Fit Polanco",
+      "venue": {
+        "type": "gym",
+        "name": "Smart Fit"
+      },
+      "location": {
+        "address": "Av. Presidente Masaryk 111",
+        "city": "CDMX",
+        "lat": 19.4328,
+        "lng": -99.1897
+      },
+      "specs": {
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "resolution": "1080x1920"
+      },
+      "photo": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&h=600&fit=crop",
+      "pricing": {
+        "basePerDay": 1800,
+        "cpm": 32
+      },
+      "traffic": {
+        "daily": 2500,
+        "peakHours": ["07:00", "08:00", "18:00", "19:00", "20:00"]
+      },
+      "availability": "available"
+    },
+    {
+      "id": "scr-003",
+      "name": "OXXO Condesa",
+      "venue": {
+        "type": "oxxo",
+        "name": "OXXO"
+      },
+      "location": {
+        "address": "Av. Tamaulipas 45",
+        "city": "CDMX",
+        "lat": 19.4119,
+        "lng": -99.1743
+      },
+      "specs": {
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "resolution": "1080x1920"
+      },
+      "photo": "https://images.unsplash.com/photo-1604719312566-8912e9227c6a?w=800&h=600&fit=crop",
+      "pricing": {
+        "basePerDay": 800,
+        "cpm": 18
+      },
+      "traffic": {
+        "daily": 1200,
+        "peakHours": ["08:00", "13:00", "19:00"]
+      },
+      "availability": "available"
+    },
+    {
+      "id": "scr-004",
+      "name": "Parque Delta - Food Court",
+      "venue": {
+        "type": "plaza",
+        "name": "Parque Delta"
+      },
+      "location": {
+        "address": "Av. Cuauhtémoc 462",
+        "city": "CDMX",
+        "lat": 19.3922,
+        "lng": -99.1534
+      },
+      "specs": {
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "resolution": "1920x1080"
+      },
+      "photo": "https://images.unsplash.com/photo-1519567241046-7f570eee3ce6?w=800&h=600&fit=crop",
+      "pricing": {
+        "basePerDay": 2200,
+        "cpm": 40
+      },
+      "traffic": {
+        "daily": 38000,
+        "peakHours": ["13:00", "14:00", "19:00", "20:00"]
+      },
+      "availability": "limited"
+    },
+    {
+      "id": "scr-005",
+      "name": "Sport City Santa Fe",
+      "venue": {
+        "type": "gym",
+        "name": "Sport City"
+      },
+      "location": {
+        "address": "Centro Comercial Santa Fe",
+        "city": "CDMX",
+        "lat": 19.3594,
+        "lng": -99.2789
+      },
+      "specs": {
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "resolution": "1080x1920"
+      },
+      "photo": "https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=800&h=600&fit=crop",
+      "pricing": {
+        "basePerDay": 2000,
+        "cpm": 38
+      },
+      "traffic": {
+        "daily": 3500,
+        "peakHours": ["06:00", "07:00", "17:00", "18:00", "19:00"]
+      },
+      "availability": "available"
+    },
+    {
+      "id": "scr-006",
+      "name": "OXXO Roma Norte",
+      "venue": {
+        "type": "oxxo",
+        "name": "OXXO"
+      },
+      "location": {
+        "address": "Av. Álvaro Obregón 286",
+        "city": "CDMX",
+        "lat": 19.4178,
+        "lng": -99.1625
+      },
+      "specs": {
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "resolution": "1080x1920"
+      },
+      "photo": "https://images.unsplash.com/photo-1601924994987-69e26d50dc26?w=800&h=600&fit=crop",
+      "pricing": {
+        "basePerDay": 850,
+        "cpm": 20
+      },
+      "traffic": {
+        "daily": 1500,
+        "peakHours": ["07:00", "12:00", "18:00"]
+      },
+      "availability": "available"
+    },
+    {
+      "id": "scr-007",
+      "name": "Centro Santa Fe - Atrio",
+      "venue": {
+        "type": "plaza",
+        "name": "Centro Santa Fe"
+      },
+      "location": {
+        "address": "Vasco de Quiroga 3800",
+        "city": "CDMX",
+        "lat": 19.3589,
+        "lng": -99.2754
+      },
+      "specs": {
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "resolution": "1920x1080"
+      },
+      "photo": "https://images.unsplash.com/photo-1567449303078-57ad995bd329?w=800&h=600&fit=crop&sat=-100",
+      "pricing": {
+        "basePerDay": 3500,
+        "cpm": 55
+      },
+      "traffic": {
+        "daily": 65000,
+        "peakHours": ["11:00", "14:00", "17:00", "20:00"]
+      },
+      "availability": "limited"
+    },
+    {
+      "id": "scr-008",
+      "name": "Metro Insurgentes - Andén",
+      "venue": {
+        "type": "transport",
+        "name": "Metro CDMX"
+      },
+      "location": {
+        "address": "Estación Insurgentes, Línea 1",
+        "city": "CDMX",
+        "lat": 19.4235,
+        "lng": -99.1671
+      },
+      "specs": {
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "resolution": "1920x1080"
+      },
+      "photo": "https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?w=800&h=600&fit=crop",
+      "pricing": {
+        "basePerDay": 1500,
+        "cpm": 12
+      },
+      "traffic": {
+        "daily": 120000,
+        "peakHours": ["07:00", "08:00", "09:00", "18:00", "19:00", "20:00"]
+      },
+      "availability": "unavailable"
+    },
+    {
+      "id": "scr-009",
+      "name": "Torre Reforma - Lobby",
+      "venue": {
+        "type": "office",
+        "name": "Torre Reforma"
+      },
+      "location": {
+        "address": "Paseo de la Reforma 483",
+        "city": "CDMX",
+        "lat": 19.4285,
+        "lng": -99.1812
+      },
+      "specs": {
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "resolution": "1080x1920"
+      },
+      "photo": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&h=600&fit=crop",
+      "pricing": {
+        "basePerDay": 2800,
+        "cpm": 65
+      },
+      "traffic": {
+        "daily": 8000,
+        "peakHours": ["08:00", "09:00", "12:00", "13:00", "18:00"]
+      },
+      "availability": "available"
+    },
+    {
+      "id": "scr-010",
+      "name": "Galerías Monterrey - Centro",
+      "venue": {
+        "type": "plaza",
+        "name": "Galerías Monterrey"
+      },
+      "location": {
+        "address": "Av. Insurgentes 2500",
+        "city": "Monterrey",
+        "lat": 25.6518,
+        "lng": -100.2895
+      },
+      "specs": {
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "resolution": "1920x1080"
+      },
+      "photo": "https://images.unsplash.com/photo-1519567241046-7f570eee3ce6?w=800&h=600&fit=crop&hue=30",
+      "pricing": {
+        "basePerDay": 2300,
+        "cpm": 42
+      },
+      "traffic": {
+        "daily": 42000,
+        "peakHours": ["12:00", "14:00", "18:00", "20:00"]
+      },
+      "availability": "available"
+    },
+    {
+      "id": "scr-011",
+      "name": "Smart Fit Monterrey Centro",
+      "venue": {
+        "type": "gym",
+        "name": "Smart Fit"
+      },
+      "location": {
+        "address": "Av. Constitución 800",
+        "city": "Monterrey",
+        "lat": 25.6697,
+        "lng": -100.3091
+      },
+      "specs": {
+        "width": 1080,
+        "height": 1920,
+        "orientation": "vertical",
+        "resolution": "1080x1920"
+      },
+      "photo": "https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=800&h=600&fit=crop",
+      "pricing": {
+        "basePerDay": 1600,
+        "cpm": 30
+      },
+      "traffic": {
+        "daily": 2200,
+        "peakHours": ["06:00", "07:00", "18:00", "19:00"]
+      },
+      "availability": "limited"
+    },
+    {
+      "id": "scr-012",
+      "name": "Plaza Andares - Escaleras",
+      "venue": {
+        "type": "plaza",
+        "name": "Andares"
+      },
+      "location": {
+        "address": "Blvd. Puerta de Hierro 4965",
+        "city": "Guadalajara",
+        "lat": 20.7062,
+        "lng": -103.4178
+      },
+      "specs": {
+        "width": 1920,
+        "height": 1080,
+        "orientation": "horizontal",
+        "resolution": "1920x1080"
+      },
+      "photo": "https://images.unsplash.com/photo-1567449303078-57ad995bd329?w=800&h=600&fit=crop&bri=-10",
+      "pricing": {
+        "basePerDay": 2600,
+        "cpm": 48
+      },
+      "traffic": {
+        "daily": 50000,
+        "peakHours": ["11:00", "14:00", "18:00", "20:00"]
+      },
+      "availability": "available"
+    }
+  ]
+}
